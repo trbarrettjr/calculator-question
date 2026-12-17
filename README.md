@@ -3,8 +3,6 @@ Random Blog Nerd Sniped Me!
 
 [Link to the blog](https://chadnauseam.com/coding/random/calculator-app)
 
-[My Original Mastodon Post](https://crosstalk.tech/@trbarrettjr/114017374664600662)
-
 ## Update No. 1
 
 Okay, after noticing the binary numbers of 1, 2, 4, 8, 16, 64, in the denominator.  My curiosity peaked
